@@ -1,13 +1,13 @@
 from tkinter import *
 import mysql.connector
-import Create_account
+from Create_account import Create_account
 class Menu(Create_account):
 
   def  __init__(self):
     screenMenu = Tk()
     self.screenMenu = screenMenu
 
-    super.__init__(self)
+    super().__init__()
     user = StringVar()
     password = StringVar()
     self.user = user
@@ -52,7 +52,7 @@ class Menu(Create_account):
   
   def menu_create_account(self):
     frameCreate = Frame(self.screenMenu)
-    buttonCreate = Button(frameCreate,text = "Créer un compte.",command = super.show_create_account())
+    buttonCreate = Button(frameCreate,text = "Créer un compte.",command = super().show_create_account())
     frameCreate.pack()
     buttonCreate.pack()
   

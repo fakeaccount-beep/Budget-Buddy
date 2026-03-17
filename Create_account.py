@@ -6,7 +6,7 @@ class Create_account:
       self.screenCreateAccount = screenCreateAccount
       rib = StringVar()
       email = StringVar()
-      Lastname = StringVar()
+      lastName = StringVar()
       firstName = StringVar()
       confirmPassword = StringVar()
       self.rib = rib
